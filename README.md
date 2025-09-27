@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Radio Producer Emotion Analysis
 
 A comprehensive system for analyzing the emotional patterns of radio hosts through voice analysis, developed by the SIPPRE Research Group at the ECE Department, University of Peloponnese.
@@ -244,4 +243,3 @@ For questions about this research:
 =======
 # radio-producer-emotion
 Visualize and analyze the emotion of the radio producers during their hosted shows.
->>>>>>> 7ea00ea3f081daf74aaa11215aee3a1863183954
